@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orivex – Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; max-width: 780px; margin: 0 auto; padding: 28px 20px 60px;
+         line-height: 1.6; color: #1d2330; }
+  h1 { font-size: 28px; margin-bottom: 4px; } h2 { font-size: 19px; margin-top: 28px; }
+  .muted { color: #5d6676; } code { background: #f1f3f6; padding: 1px 5px; border-radius: 4px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Orivex – Privacy Policy</h1>
+<p class="muted">Last updated: 16 December 2026 · App: Orivex (package <code>com.orivex.trading</code>) · Developer: Suraj Kumar ·
+Contact: <a href="mailto:surajk25959@gmail.com">surajk25959@gmail.com</a></p>
+
+<h2>Summary</h2>
+<p>Orivex runs a crypto trading bot on your own phone. It has <b>no account and no Orivex server</b>. We (the developer) do not
+collect, store, sell or share any personal data. Everything the app keeps stays on your phone.</p>
+
+<h2>Data stored only on your phone</h2>
+<ul>
+  <li><b>Exchange API key and secret</b> you enter, kept in Android's encrypted storage (Android Keystore). They never leave your
+      phone except as signatures on requests to the exchange you chose.</li>
+  <li>Bot settings, paper-trading balance, your trade history, activity log and saved forecasts.</li>
+  <li>The optional Kronos AI model files, if you download them.</li>
+</ul>
+<p>You can delete all of it at any time: remove the API key in <i>Settings</i>, or uninstall the app (this deletes everything).</p>
+
+<h2>Services the app talks to (directly from your phone)</h2>
+<ul>
+  <li><b>Your exchange</b> (Delta Exchange India, CoinDCX or CoinSwitch PRO): market data, and, only if you connect an API key,
+      balance, positions and orders on your own account. The exchange's privacy policy applies to that account.</li>
+  <li><b>api.ipify.org / ipv4.icanhazip.com</b>: to show your public IP address, so you can add it to your exchange API key whitelist.</li>
+  <li><b>Hugging Face</b> (huggingface.co): only when you tap "Download" for the Kronos model; it serves the open-source model files.</li>
+</ul>
+<p>Orivex does not use advertising, analytics, crash-reporting or tracking SDKs.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><b>Internet / network state</b>: to reach the exchange and market data.</li>
+  <li><b>Notifications</b>: to tell you about trades, rebalances and problems (for example an IP that the exchange blocks).</li>
+  <li><b>Run in background / after restart</b> (WorkManager, boot completed): the bot checks the market about once an hour.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Orivex is for adults (18+) only. It is not directed at children and we do not knowingly collect data from anyone.</p>
+
+<h2>Risk notice</h2>
+<p>Orivex is a software tool, not an exchange, broker or adviser, and it never holds your money. Trading crypto futures is risky and
+you can lose money; past test results do not guarantee future results.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+</body>
+</html>
