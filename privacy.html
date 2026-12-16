@@ -18,8 +18,9 @@
 Contact: <a href="mailto:apextradesupport@gmail.com">apextradesupport@gmail.com</a></p>
 
 <h2>Summary</h2>
-<p>Orivex runs a crypto trading bot on your own phone. It has <b>no account and no Orivex server</b>. We (the developer) do not
-collect, store, sell or share any personal data. Everything the app keeps stays on your phone.</p>
+<p>Orivex runs a crypto trading bot on your own phone. It has <b>no account and no Orivex server</b>. We (the developer) never
+receive, store, sell or share your data. Everything the app keeps stays on your phone, and the only data that leaves it goes
+straight from your phone to the exchange you chose.</p>
 
 <h2>Data stored only on your phone</h2>
 <ul>
@@ -38,6 +39,17 @@ collect, store, sell or share any personal data. Everything the app keeps stays 
   <li><b>Hugging Face</b> (huggingface.co): only when you tap "Download" for the Kronos model; it serves the open-source model files.</li>
 </ul>
 <p>Orivex does not use advertising, analytics, crash-reporting or tracking SDKs.</p>
+
+<h2>What the Google Play "Data safety" section lists</h2>
+<p>Google Play counts any data that an app sends off the phone as "collected", even when it goes to a third party and never
+reaches the developer. For Orivex that is the following, and only in Live mode after you connect your own API key:</p>
+<ul>
+  <li><b>User IDs</b>: your exchange API key, sent with each request so the exchange knows the request is from your account.</li>
+  <li><b>Purchase history</b>: the orders the bot places, changes or closes on your exchange account.</li>
+</ul>
+<p>Both go over an encrypted connection (HTTPS) directly to your exchange, are used only to run the bot, and are not shared
+with anyone else. In Paper mode no personal data leaves your phone. Your exchange keeps the records of your orders under its own
+privacy policy, and you can revoke the API key on the exchange's website at any time.</p>
 
 <h2>Permissions</h2>
 <ul>
